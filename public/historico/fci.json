@@ -291,6 +291,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 19.54
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 19.56
     }
   ],
   "fci-1810-ahorros-activos": [
@@ -847,6 +851,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 24.29
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 25.85
     }
   ],
   "fci-1822-raices-abierto-pymes": [
@@ -1089,6 +1097,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 20.23
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 20.24
     }
   ],
   "fci-1822-raices-ahorro-pesos-clase-b": [
@@ -1243,6 +1255,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 20.85
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 20.86
     }
   ],
   "fci-1822-raices-inversion": [
@@ -1261,6 +1277,10 @@
     {
       "fecha": "2026-12-15",
       "valor": 18.31
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 21.5
     }
   ],
   "fci-1822-raices-valores-fiduciarios": [
@@ -1555,6 +1575,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 24.06
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 24.95
     }
   ],
   "fci-abierto-momentum-pymes-clase-a": [
@@ -1975,6 +1999,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 21.03
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 21.05
     }
   ],
   "fci-adcap-ahorro-pesos-fondo-de-dinero-clase-c": [
@@ -2269,6 +2297,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 21.35
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 21.36
     }
   ],
   "fci-adcap-ahorro-pesos-fondo-de-dinero-clase-g": [
@@ -2835,6 +2867,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 24.14
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 26.67
     }
   ],
   "fci-adcap-financiamiento-1-clase-b": [
@@ -3125,6 +3161,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 24.98
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 25
     }
   ],
   "fci-adcap-financiamiento-abierto-pymes-clase-b": [
@@ -3383,6 +3423,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 19.97
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 20.68
     }
   ],
   "fci-adcap-s-c-renta-corporativa-corto-plazo-abierto-pymes-clase-a": [
@@ -3713,6 +3757,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 19.73
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 19.74
     }
   ],
   "fci-allaria-ahorro-clase-c": [
@@ -4007,6 +4055,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 20.5
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 20.51
     }
   ],
   "fci-allaria-ahorro-clase-e": [
@@ -4301,6 +4353,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 20.4
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 20.41
     }
   ],
   "fci-allaria-ahorro-plus-clase-b": [
@@ -4595,6 +4651,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 25.94
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 27.15
     }
   ],
   "fci-allaria-calificado-clase-b": [
@@ -5055,6 +5115,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 28.04
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 28.54
     }
   ],
   "fci-allaria-cobertura-dinamica-clase-b": [
@@ -5223,6 +5287,10 @@
     {
       "fecha": "2026-12-18",
       "valor": -7.1
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": -2.89
     }
   ],
   "fci-allaria-diversificado-clase-a": [
@@ -5405,6 +5473,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 8.55
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 8.87
     }
   ],
   "fci-allaria-diversificado-clase-b": [
@@ -5593,6 +5665,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 9.31
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 9.63
     }
   ],
   "fci-allaria-dolar-retorno-total-clase-a": [
@@ -5687,6 +5763,10 @@
     {
       "fecha": "2026-12-18",
       "valor": -12.06
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": -14.27
     }
   ],
   "fci-allaria-estrategico-clase-a": [
@@ -5821,6 +5901,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 23.68
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 23.59
     }
   ],
   "fci-allaria-estructurado-clase-b": [
@@ -6115,6 +6199,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 23.13
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 23.67
     }
   ],
   "fci-allaria-estructurado-clase-c": [
@@ -6409,6 +6497,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 23.13
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 23.67
     }
   ],
   "fci-allaria-gestion-clase-b": [
@@ -6703,6 +6795,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 25.69
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 26.08
     }
   ],
   "fci-allaria-gestion-dinamica-clase-b": [
@@ -6997,6 +7093,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 30.37
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 32.3
     }
   ],
   "fci-allaria-gestion-ii-clase-c": [
@@ -7291,6 +7391,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 21.4
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 21.86
     }
   ],
   "fci-allaria-patrimonio-ii-clase-c": [
@@ -7585,6 +7689,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 37.01
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 41.45
     }
   ],
   "fci-allaria-patrimonio-iv-clase-b": [
@@ -7859,6 +7967,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 38.23
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 40.2
     }
   ],
   "fci-allaria-patrimonio-v-clase-b": [
@@ -8153,6 +8265,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 21.79
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 25.71
     }
   ],
   "fci-allaria-performance-clase-b": [
@@ -8203,6 +8319,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 0.67
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 2.85
     }
   ],
   "fci-allaria-principal-clase-b": [
@@ -8553,6 +8673,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 21.31
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 22.43
     }
   ],
   "fci-alpha-ahorro-clase-c": [
@@ -8811,6 +8935,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 20.54
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 21.66
     }
   ],
   "fci-alpha-pesos-clase-a": [
@@ -9105,6 +9233,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 19.51
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 19.52
     }
   ],
   "fci-alpha-pesos-clase-b": [
@@ -9398,6 +9530,10 @@
     },
     {
       "fecha": "2026-12-18",
+      "valor": 18.23
+    },
+    {
+      "fecha": "2026-12-19",
       "valor": 18.23
     }
   ],
@@ -9693,6 +9829,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 18.65
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 18.67
     }
   ],
   "fci-alpha-renta-capital-pesos-clase-a": [
@@ -10123,6 +10263,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 19.74
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 19.72
     }
   ],
   "fci-argenfunds-renta-dinamica-clase-b": [
@@ -10197,6 +10341,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 23.77
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 22.99
     }
   ],
   "fci-argenfunds-renta-fija-ii-clase-b": [
@@ -10491,6 +10639,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 13.42
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 14.35
     }
   ],
   "fci-argentaria-bavsa-global-clase-b": [
@@ -10967,6 +11119,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 20.95
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 21.81
     }
   ],
   "fci-axis-estrategia-31-clase-b": [
@@ -11261,6 +11417,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 20.83
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 20.63
     }
   ],
   "fci-axis-imsa-fci-abierto-pymes-federal-argentina-clase-b": [
@@ -11585,6 +11745,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 20.57
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 21.62
     }
   ],
   "fci-balanz-capital-ahorro-clase-b": [
@@ -11879,6 +12043,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 20.98
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 22.05
     }
   ],
   "fci-balanz-capital-ahorro-clase-c": [
@@ -12395,6 +12563,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 21.4
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 22.48
     }
   ],
   "fci-balanz-capital-money-market-clase-a": [
@@ -12689,6 +12861,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 18.46
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 18.49
     }
   ],
   "fci-balanz-capital-money-market-clase-b": [
@@ -12983,6 +13159,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 18.97
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 19
     }
   ],
   "fci-balanz-capital-money-market-clase-c": [
@@ -13277,6 +13457,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 19.28
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 19.31
     }
   ],
   "fci-balanz-capital-money-market-clase-d": [
@@ -13571,6 +13755,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 19.39
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 19.41
     }
   ],
   "fci-balanz-capital-renta-fija-clase-d": [
@@ -13903,6 +14091,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 23.64
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 23.97
     }
   ],
   "fci-balanz-institucional-clase-a": [
@@ -14197,6 +14389,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 7.84
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 9.14
     }
   ],
   "fci-balanz-performance-xi-clase-d": [
@@ -14491,6 +14687,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 16.33
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 17.87
     }
   ],
   "fci-balanz-renta-fija-estrategica-clase-d": [
@@ -14745,6 +14945,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 17.35
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 19.24
     }
   ],
   "fci-bavsa-ahorro-clase-b": [
@@ -16947,6 +17151,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 20.57
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 20.58
     }
   ],
   "fci-champaqui-fondo-inmediato-clase-c": [
@@ -17241,6 +17449,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 20.85
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 20.86
     }
   ],
   "fci-champaqui-fondo-inmediato-plus-clase-b": [
@@ -17535,6 +17747,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 20.94
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 20.95
     }
   ],
   "fci-champaqui-fondo-inmediato-plus-clase-d": [
@@ -17557,6 +17773,12 @@
     {
       "fecha": "2026-10-28",
       "valor": 20.9
+    }
+  ],
+  "fci-chimpay-retorno-total-clase-c": [
+    {
+      "fecha": "2026-12-19",
+      "valor": -9.98
     }
   ],
   "fci-ciclo-nova-ahorro-clase-c": [
@@ -17765,6 +17987,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 22.2
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 22.24
     }
   ],
   "fci-ciclo-nova-multiestrategia-ii-clase-b": [
@@ -18059,6 +18285,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 20.13
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 20.92
     }
   ],
   "fci-ciclo-nova-multiestrategia-iv-clase-a": [
@@ -18407,6 +18637,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 21
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 21.58
     }
   ],
   "fci-ciclo-nova-pyme-clase-b": [
@@ -18707,6 +18941,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 33.07
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 33.09
     }
   ],
   "fci-ciclo-nova-retorno-total-iii-clase-a": [
@@ -18997,6 +19235,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 32.76
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 32.8
     }
   ],
   "fci-ciclo-nova-retorno-total-iii-clase-b": [
@@ -19287,6 +19529,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 32.76
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 32.8
     }
   ],
   "fci-ciclo-nova-retorno-total-iv-clase-b": [
@@ -19353,6 +19599,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 12.13
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 14.15
     }
   ],
   "fci-cocos-ahorro-clase-b": [
@@ -19415,6 +19665,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 18.96
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 19
     }
   ],
   "fci-cocos-ahorro-clase-c": [
@@ -19647,6 +19901,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 2.9
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 6.87
     }
   ],
   "fci-cocos-medalla-clase-b": [
@@ -19849,6 +20107,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 2.9
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 6.87
     }
   ],
   "fci-cocos-pesos-plus-clase-a": [
@@ -20139,6 +20401,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 21.27
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 21.32
     }
   ],
   "fci-cocos-pesos-plus-clase-b": [
@@ -20429,6 +20695,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 21.27
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 21.32
     }
   ],
   "fci-cocos-premium-equity-clase-b": [
@@ -20491,6 +20761,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 7.93
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 7.61
     }
   ],
   "fci-cocos-rendimiento-clase-a": [
@@ -20785,6 +21059,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 21.22
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 21.24
     }
   ],
   "fci-cocos-rendimiento-clase-b": [
@@ -21075,6 +21353,10 @@
     {
       "fecha": "2026-12-17",
       "valor": 21.2
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 21.24
     }
   ],
   "fci-compass-ahorro-en-dolares-clase-d": [
@@ -21153,6 +21435,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 28.85
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 28.78
     }
   ],
   "fci-compass-argentina-abierto-pymes-clase-b": [
@@ -21427,6 +21713,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 18.27
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 19.14
     }
   ],
   "fci-compass-renta-mixta-clase-b": [
@@ -21721,6 +22011,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 18.83
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 18.87
     }
   ],
   "fci-compass-renta-mixta-v-clase-b": [
@@ -22015,6 +22309,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 39.14
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 40.35
     }
   ],
   "fci-compass-renta-mixta-vi-clase-a": [
@@ -22261,6 +22559,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 28.08
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 33.08
     }
   ],
   "fci-compass-renta-mixta-vi-clase-c": [
@@ -22519,6 +22821,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 29.77
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 34.8
     }
   ],
   "fci-compass-renta-plus-ii-clase-b": [
@@ -22813,6 +23119,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 26.45
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 27.12
     }
   ],
   "fci-consultatio-abierto-pymes-clase-b": [
@@ -23109,6 +23419,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 14.18
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 16.38
     }
   ],
   "fci-consultatio-balance-fund-clase-b": [
@@ -23399,6 +23713,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 15.11
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 17.31
     }
   ],
   "fci-consultatio-deuda-argentina-clase-b": [
@@ -23685,6 +24003,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 14.38
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 16
     }
   ],
   "fci-consultatio-gestion-i-clase-b": [
@@ -23979,6 +24301,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 15.14
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 17.7
     }
   ],
   "fci-consultatio-renta-mixta-clase-c": [
@@ -24273,6 +24599,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 22.86
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 24.71
     }
   ],
   "fci-consultatio-renta-nacional-clase-b": [
@@ -24419,6 +24749,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 26.02
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 27.12
     }
   ],
   "fci-consultatio-renta-plus": [
@@ -24713,6 +25047,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 18.08
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 20.83
     }
   ],
   "fci-consultatio-zero-clase-b": [
@@ -24881,6 +25219,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 18.94
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 18.96
     }
   ],
   "fci-crecer-ahorro-clase-b": [
@@ -25175,6 +25517,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 22.53
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 22.8
     }
   ],
   "fci-crecer-liquidez-clase-a": [
@@ -25539,6 +25885,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 20.08
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 20.08
     }
   ],
   "fci-cyc-renta-mixta-clase-b": [
@@ -25597,6 +25947,10 @@
     {
       "fecha": "2026-09-26",
       "valor": -16.85
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": -13.05
     }
   ],
   "fci-delta-ahorro-clase-b": [
@@ -25891,6 +26245,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 20.54
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 20.89
     }
   ],
   "fci-delta-empresas-argentinas-pymes-clase-b": [
@@ -26197,6 +26555,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 19.75
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 19.68
     }
   ],
   "fci-delta-gestion-v-clase-b": [
@@ -26455,6 +26817,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 3.07
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 6.53
     }
   ],
   "fci-delta-gestion-vii-clase-b": [
@@ -26537,6 +26903,10 @@
     {
       "fecha": "2026-12-18",
       "valor": -16.38
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": -11.32
     }
   ],
   "fci-delta-pesos-clase-a": [
@@ -26819,6 +27189,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 17.46
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 17.47
     }
   ],
   "fci-delta-pesos-clase-b": [
@@ -27113,6 +27487,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 18.99
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 19.01
     }
   ],
   "fci-delta-pesos-clase-d": [
@@ -27581,6 +27959,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 19.55
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 19.56
     }
   ],
   "fci-dxa-multicobertura-clase-a": [
@@ -27871,6 +28253,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 9.98
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 22.12
     }
   ],
   "fci-dxa-multicobertura-clase-b": [
@@ -28161,6 +28547,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 9.82
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 21.96
     }
   ],
   "fci-fba-money-market-pesos-clase-a": [
@@ -28455,6 +28845,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 19.29
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 19.28
     }
   ],
   "fci-fba-money-market-pesos-clase-b": [
@@ -28749,6 +29143,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 19.28
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 19.27
     }
   ],
   "fci-fba-renta-fija-pesos-i-clase-a": [
@@ -28931,6 +29329,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 21.79
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 23.69
     }
   ],
   "fci-fba-renta-fija-pesos-i-clase-b": [
@@ -29645,6 +30047,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 21.9
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 23.29
     }
   ],
   "fci-fima-ahorro-pesos-clase-b": [
@@ -29939,6 +30345,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 22.48
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 23.87
     }
   ],
   "fci-fima-ahorro-pesos-clase-c": [
@@ -30233,6 +30643,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 22.9
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 24.29
     }
   ],
   "fci-fima-ahorro-plus-clase-a": [
@@ -30527,6 +30941,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 21.43
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 22.46
     }
   ],
   "fci-fima-ahorro-plus-clase-b": [
@@ -30821,6 +31239,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 22
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 23.03
     }
   ],
   "fci-fima-ahorro-plus-clase-c": [
@@ -31115,6 +31537,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 22.42
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 23.45
     }
   ],
   "fci-fima-balanceado-clase-c": [
@@ -31365,6 +31791,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 26.95
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 27.91
     }
   ],
   "fci-fima-fci-abierto-pymes-clase-c": [
@@ -31523,6 +31953,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 17.85
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 17.85
     }
   ],
   "fci-fima-premium-clase-b": [
@@ -31612,6 +32046,10 @@
     },
     {
       "fecha": "2026-12-18",
+      "valor": 19.36
+    },
+    {
+      "fecha": "2026-12-19",
       "valor": 19.36
     }
   ],
@@ -31703,6 +32141,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 19.72
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 19.72
     }
   ],
   "fci-fima-premium-clase-n": [
@@ -31792,6 +32234,10 @@
     },
     {
       "fecha": "2026-12-18",
+      "valor": 19.94
+    },
+    {
+      "fecha": "2026-12-19",
       "valor": 19.94
     }
   ],
@@ -32087,6 +32533,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 12.52
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 13.49
     }
   ],
   "fci-fima-renta-pesos-clase-c": [
@@ -32381,6 +32831,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 13.29
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 14.26
     }
   ],
   "fci-fima-renta-plus-clase-a": [
@@ -32737,6 +33191,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 23.14
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 23.82
     }
   ],
   "fci-first-abierto-pymes-clase-c": [
@@ -33039,6 +33497,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 20.68
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 20.69
     }
   ],
   "fci-fundcorp-liquidez-clase-c": [
@@ -33351,6 +33813,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 20.86
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 22.07
     }
   ],
   "fci-gainvest-capital-iii-clase-b": [
@@ -34347,6 +34813,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 39.76
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 39.17
     }
   ],
   "fci-galileo-argentina-clase-b": [
@@ -34637,6 +35107,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 40.29
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 39.69
     }
   ],
   "fci-galileo-event-driven-clase-a": [
@@ -34879,6 +35353,10 @@
     {
       "fecha": "2026-12-18",
       "valor": -5.79
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": -5.29
     }
   ],
   "fci-galileo-event-driven-clase-b": [
@@ -35125,6 +35603,10 @@
     {
       "fecha": "2026-12-18",
       "valor": -5.05
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": -4.54
     }
   ],
   "fci-galileo-fci-abierto-pymes-clase-b": [
@@ -35425,6 +35907,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 39.67
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 41.44
     }
   ],
   "fci-galileo-renta-fija-clase-a": [
@@ -35715,6 +36201,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 15.47
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 18.03
     }
   ],
   "fci-galileo-renta-fija-clase-b": [
@@ -36005,6 +36495,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 15.71
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 18.27
     }
   ],
   "fci-gmc-retorno-total-clase-b": [
@@ -36251,6 +36745,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 0.62
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 0.74
     }
   ],
   "fci-gmc-retorno-total-clase-c": [
@@ -36497,6 +36995,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 0.66
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 0.79
     }
   ],
   "fci-gmc-retorno-total-ii-clase-c": [
@@ -36739,6 +37241,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 27.41
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 29.37
     }
   ],
   "fci-gmc-retorno-total-v-clase-f": [
@@ -37005,6 +37511,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 6.39
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 8.1
     }
   ],
   "fci-gmc-retorno-total-vi-clase-c": [
@@ -37489,6 +37999,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 18.1
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 18.75
     }
   ],
   "fci-gss-retorno-total-clase-b": [
@@ -37779,6 +38293,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 17.32
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 17.97
     }
   ],
   "fci-iam-ahorro-pesos-clase-b": [
@@ -38073,6 +38591,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 21
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 21.01
     }
   ],
   "fci-iam-dinamico-fci-abierto-pymes-clase-b": [
@@ -38379,6 +38901,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 22.59
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 23.98
     }
   ],
   "fci-insider-retorno-estrategico-clase-a": [
@@ -38585,6 +39111,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 6.91
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 10.88
     }
   ],
   "fci-insider-retorno-estrategico-clase-b": [
@@ -38791,6 +39321,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 7.32
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 11.26
     }
   ],
   "fci-iol-cash-management-clase-a": [
@@ -39061,6 +39595,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 22.18
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 23.47
     }
   ],
   "fci-lombard-abierto-plus": [
@@ -39577,6 +40115,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 21.03
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 21.03
     }
   ],
   "fci-maf-empresas-pymes": [
@@ -39907,6 +40449,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 20.51
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 20.53
     }
   ],
   "fci-max-dinamico-ii-clase-b": [
@@ -39981,6 +40527,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 22.96
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 23.01
     }
   ],
   "fci-max-gestion-abierto-pyme-i-clase-e": [
@@ -40281,6 +40831,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 19.58
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 19.62
     }
   ],
   "fci-max-retorno-total-pesos-clase-d": [
@@ -40523,6 +41077,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 43.37
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 47.46
     }
   ],
   "fci-max-retorno-total-pesos-ii-clase-d": [
@@ -40813,6 +41371,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 24.56
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 24.63
     }
   ],
   "fci-max-retorno-total-pesos-iii-clase-d": [
@@ -41103,6 +41665,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 40.01
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 41.84
     }
   ],
   "fci-max-retorno-total-pesos-iv-clase-d": [
@@ -41393,6 +41959,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 28.02
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 30.06
     }
   ],
   "fci-megaqm-balanceado-clase-a": [
@@ -41683,6 +42253,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 24.04
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 24.94
     }
   ],
   "fci-megaqm-balanceado-clase-b": [
@@ -41973,6 +42547,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 25.37
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 26.27
     }
   ],
   "fci-megaqm-cobertura-fcia-pymes-clase-b": [
@@ -42381,6 +42959,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 18.54
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 19.04
     }
   ],
   "fci-megaqm-pesos-clase-b": [
@@ -42675,6 +43257,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 20.71
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 20.74
     }
   ],
   "fci-megaqm-retorno-absoluto-clase-a": [
@@ -42925,6 +43511,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 20.35
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 21.65
     }
   ],
   "fci-megaqm-retorno-absoluto-clase-b": [
@@ -43175,6 +43765,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 21.14
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 22.44
     }
   ],
   "fci-megaqm-retorno-total-clase-a": [
@@ -43425,6 +44019,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 21.84
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 23.23
     }
   ],
   "fci-megaqm-retorno-total-clase-b": [
@@ -43699,6 +44297,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 22.63
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 24.03
     }
   ],
   "fci-mercado-fondo-clase-a": [
@@ -43993,6 +44595,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 19.45
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 19.46
     }
   ],
   "fci-mercado-fondo-clase-c": [
@@ -44223,6 +44829,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 20.48
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 20.49
     }
   ],
   "fci-mp-ahorro-clase-a": [
@@ -44517,6 +45127,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 22.85
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 23.77
     }
   ],
   "fci-mp-ahorro-clase-c": [
@@ -44575,6 +45189,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 23.88
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 24.84
     }
   ],
   "fci-novus-gestion-clase-f": [
@@ -44869,6 +45487,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 25.1
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 25.14
     }
   ],
   "fci-novus-liquidez-fondo-de-dinero-clase-b": [
@@ -45225,6 +45847,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 17.1
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 17.52
     }
   ],
   "fci-novus-renta-capital-clase-b": [
@@ -45553,6 +46179,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 46.06
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 48.5
     }
   ],
   "fci-optimum-global-investment-grade": [
@@ -45847,6 +46477,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 25.57
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 30.11
     }
   ],
   "fci-parakeet-cobalto-estrategia-clase-a": [
@@ -46021,6 +46655,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 27.58
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 28.29
     }
   ],
   "fci-parakeet-cobalto-estrategia-clase-b": [
@@ -46179,6 +46817,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 28.1
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 28.81
     }
   ],
   "fci-pellegrini-crecimiento-clase-b": [
@@ -46473,6 +47115,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 12.05
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 13.71
     }
   ],
   "fci-pellegrini-empresas-argentinas-pymes": [
@@ -46967,6 +47613,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 21.94
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 23.11
     }
   ],
   "fci-pellegrini-renta-fija-ii-clase-b": [
@@ -47237,6 +47887,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 15.05
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 16.41
     }
   ],
   "fci-pellegrini-renta-fija-iii-clase-b": [
@@ -47323,6 +47977,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 19.09
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 20.48
     }
   ],
   "fci-pellegrini-renta-fija-publica-clase-a": [
@@ -47341,6 +47999,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 22.39
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 23.84
     }
   ],
   "fci-pellegrini-renta-pesos-clase-a": [
@@ -47635,6 +48297,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 20.98
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 20.99
     }
   ],
   "fci-pellegrini-renta-pesos-clase-b": [
@@ -47929,6 +48595,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 21.49
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 21.51
     }
   ],
   "fci-pellegrini-retorno-total-clase-b": [
@@ -48241,6 +48911,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 16.2
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 19.13
     }
   ],
   "fci-pionero-desarrollo-clase-b": [
@@ -48531,6 +49205,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 34.99
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 36.12
     }
   ],
   "fci-pionero-empresas-fci-abierto-pymes-clase-a": [
@@ -48837,6 +49515,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 16.79
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 17.77
     }
   ],
   "fci-pionero-horizonte-clase-b": [
@@ -49127,6 +49809,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 42.72
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 44.63
     }
   ],
   "fci-pionero-multiestrategia-mix-clase-b": [
@@ -49353,6 +50039,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 24.73
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 25.8
     }
   ],
   "fci-pionero-patrimonio-i-clase-a": [
@@ -49643,6 +50333,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 23.3
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 24.73
     }
   ],
   "fci-pionero-patrimonio-i-clase-b": [
@@ -49937,6 +50631,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 23.87
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 25.3
     }
   ],
   "fci-pionero-pesos-clase-a": [
@@ -50231,6 +50929,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 17.69
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 17.7
     }
   ],
   "fci-pionero-pesos-clase-b": [
@@ -50525,6 +51227,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 19.03
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 19.04
     }
   ],
   "fci-pionero-pesos-plus-clase-a": [
@@ -50615,6 +51321,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 18.13
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 18.13
     }
   ],
   "fci-pionero-pesos-plus-clase-b": [
@@ -50704,6 +51414,10 @@
     },
     {
       "fecha": "2026-12-18",
+      "valor": 19.47
+    },
+    {
+      "fecha": "2026-12-19",
       "valor": 19.47
     }
   ],
@@ -50999,12 +51713,20 @@
     {
       "fecha": "2026-12-18",
       "valor": 23.21
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 24.13
     }
   ],
   "fci-pionero-renta-ahorro-plus-clase-b": [
     {
       "fecha": "2026-12-18",
       "valor": 32.96
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 33.38
     }
   ],
   "fci-pionero-renta-balanceado-clase-b": [
@@ -51199,6 +51921,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 19.85
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 20.65
     }
   ],
   "fci-pionero-renta-estrategico-clase-b": [
@@ -51429,6 +52155,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 8.19
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 11.13
     }
   ],
   "fci-pionero-retorno-total-clase-a": [
@@ -51715,6 +52445,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 25.49
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 28.98
     }
   ],
   "fci-pionero-retorno-total-clase-b": [
@@ -51961,6 +52695,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 26.26
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 29.76
     }
   ],
   "fci-premier-abierto-pymes-clase-a": [
@@ -52261,6 +52999,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 20.51
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 20.52
     }
   ],
   "fci-premier-renta-cp-en-pesos-clase-c": [
@@ -52555,6 +53297,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 21.28
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 21.3
     }
   ],
   "fci-premier-renta-fija-ahorro-clase-a": [
@@ -52879,6 +53625,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 22.39
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 23.31
     }
   ],
   "fci-puente-liquidez-pesos-clase-b": [
@@ -53429,6 +54179,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 20.06
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 20.08
     }
   ],
   "fci-sbs-ahorro-pesos-clase-d": [
@@ -53723,6 +54477,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 20.83
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 20.85
     }
   ],
   "fci-sbs-balanceado-clase-b": [
@@ -53881,6 +54639,10 @@
     {
       "fecha": "2026-12-18",
       "valor": -1.75
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 2.71
     }
   ],
   "fci-sbs-patrimonio-iii-clase-b": [
@@ -54175,6 +54937,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 16.52
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 17.93
     }
   ],
   "fci-sbs-patrimonio-ix-clase-b": [
@@ -54449,6 +55215,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 45.54
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 47.42
     }
   ],
   "fci-sbs-patrimonio-v-clase-b": [
@@ -54777,6 +55547,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 41.84
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 43.5
     }
   ],
   "fci-sbs-patrimonio-viii-clase-b": [
@@ -55071,6 +55845,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 20.27
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 20.76
     }
   ],
   "fci-sbs-renta-fija-total-clase-fpn": [
@@ -55357,6 +56135,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 46.39
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 48.27
     }
   ],
   "fci-sbs-retorno-total-clase-a": [
@@ -55503,6 +56285,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 29
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 32.5
     }
   ],
   "fci-sbs-retorno-total-clase-b": [
@@ -55653,6 +56439,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 30.04
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 33.55
     }
   ],
   "fci-sbs-tavelli-abierto-pymes-clase-p": [
@@ -55953,6 +56743,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 24.16
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 26.02
     }
   ],
   "fci-schroder-balanceado-clase-b": [
@@ -56247,6 +57041,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 21.32
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 22.92
     }
   ],
   "fci-schroder-capital-renta-fija-clase-b": [
@@ -56533,6 +57331,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 21.77
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 24.2
     }
   ],
   "fci-schroder-crecimiento-clase-b": [
@@ -56547,6 +57349,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 17.9
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 18.79
     }
   ],
   "fci-schroder-crecimiento-dos-clase-b": [
@@ -56705,6 +57511,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 18.36
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 19.86
     }
   ],
   "fci-schroder-crecimiento-tres-clase-a": [
@@ -56995,6 +57805,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 24.61
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 24.57
     }
   ],
   "fci-schroder-crecimiento-tres-clase-b": [
@@ -57285,6 +58099,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 25.44
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 25.4
     }
   ],
   "fci-schroder-desarrollo-y-crecimiento-pymes-clase-b": [
@@ -57597,6 +58415,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 20.94
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 20.95
     }
   ],
   "fci-schroder-patrimonio-dos-clase-c": [
@@ -57887,6 +58709,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 30.48
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 31.69
     }
   ],
   "fci-schroder-renta-global-clase-b": [
@@ -58181,6 +59007,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 22.14
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 24.75
     }
   ],
   "fci-schroder-renta-global-dos-clase-b": [
@@ -58475,6 +59305,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 22.82
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 24.81
     }
   ],
   "fci-schroder-renta-plus-clase-b": [
@@ -58769,6 +59603,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 23.87
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 24.98
     }
   ],
   "fci-schroder-retorno-absoluto-clase-b": [
@@ -59063,6 +59901,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 21.18
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 22.14
     }
   ],
   "fci-sf-value-clase-a": [
@@ -59109,6 +59951,10 @@
     {
       "fecha": "2026-10-28",
       "valor": -10.68
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": -19.86
     }
   ],
   "fci-st-zero-clase-b": [
@@ -59485,6 +60331,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 18.12
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 18.14
     }
   ],
   "fci-super-ahorro-clase-b": [
@@ -59779,6 +60629,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 19.46
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 19.48
     }
   ],
   "fci-super-ahorro-clase-h": [
@@ -60073,6 +60927,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 19.46
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 19.48
     }
   ],
   "fci-super-ahorro-clase-l": [
@@ -60389,6 +61247,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 19.3
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 19.47
     }
   ],
   "fci-super-ahorro-plus-clase-b": [
@@ -60683,6 +61545,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 20.28
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 20.45
     }
   ],
   "fci-super-ahorro-plus-clase-h": [
@@ -60977,6 +61843,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 20.28
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 20.45
     }
   ],
   "fci-super-bonos-clase-a": [
@@ -61277,6 +62147,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 34.51
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 35.72
     }
   ],
   "fci-superfondo-combinado-clase-a": [
@@ -61571,6 +62445,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 15.07
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 19.24
     }
   ],
   "fci-superfondo-multirenta-clase-b": [
@@ -61865,6 +62743,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 37.09
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 39.1
     }
   ],
   "fci-superfondo-renta-balance-clase-b": [
@@ -62455,6 +63337,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 16.24
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 17.29
     }
   ],
   "fci-superfondo-renta-fija-clase-a": [
@@ -62749,6 +63635,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 17.42
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 18.51
     }
   ],
   "fci-superfondo-renta-mixta-clase-b": [
@@ -63043,6 +63933,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 34.84
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 36.66
     }
   ],
   "fci-supergestion-balanceado-clase-c": [
@@ -63337,6 +64231,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 19
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 25.04
     }
   ],
   "fci-supergestion-clase-a": [
@@ -63543,6 +64441,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 0.38
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 5.53
     }
   ],
   "fci-supergestion-mix-vi-clase-a": [
@@ -63837,6 +64739,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 21.81
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 22.58
     }
   ],
   "fci-supergestion-mix-vi-clase-b": [
@@ -64447,6 +65353,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 19.93
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 19.95
     }
   ],
   "fci-toronto-trust-balanceado-clase-b": [
@@ -64741,6 +65651,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 24.93
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 25.39
     }
   ],
   "fci-toronto-trust-gestion-clase-b": [
@@ -65183,6 +66097,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 20.27
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 20.32
     }
   ],
   "fci-ualintec-ahorro-pesos-clase-b": [
@@ -65233,6 +66151,10 @@
     {
       "fecha": "2026-12-17",
       "valor": 21.07
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 21.09
     }
   ],
   "fci-ualintec-retorno-total-clase-a": [
@@ -65367,6 +66289,16 @@
     {
       "fecha": "2026-10-27",
       "valor": -17.83
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 8.92
+    }
+  ],
+  "fci-ualintec-retorno-total-clase-c": [
+    {
+      "fecha": "2026-12-19",
+      "valor": 10.34
     }
   ],
   "fci-unico-liquidez-pesos-clase-b": [
@@ -65467,6 +66399,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 21.94
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 21.92
     }
   ],
   "fci-valiant-abierto-pymes-clase-a": [
@@ -65987,6 +66923,10 @@
     {
       "fecha": "2026-12-18",
       "valor": 39.01
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 40.71
     }
   ],
   "fci-zofingen-pesos-ya-clase-b": [
